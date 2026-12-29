@@ -1,5 +1,7 @@
 # Setbox — Personal, Home & Lightweight Team Productivity
 
+![Setbox — Calm, clutter-free, multi-tenant productivity app with built-in MCP server](docs/assets/setbox-banner.svg)
+
 All-in-one productivity app (**tasks, My Day, Moment, Smart Grocery, Kanban, and calendar**), **multi-tenant from day one** (`user_id` + `workspace_id`), zero ads, deployable as a **single Docker container** (self-hosted VPS or Google Cloud Run), with a **built-in MCP server**.
 
 ## MVP Scope

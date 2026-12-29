@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Setbox — Calm, clutter-free, multi-tenant productivity app with built-in MCP server">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0c192c" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="logoBox" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bgGrad)" />
+  <rect width="1280" height="640" fill="url(#grid)" />
+  <rect width="1280" height="640" fill="url(#glowLeft)" />
+  <rect width="1280" height="640" fill="url(#glowRight)" />
+
+  <!-- Subtle outer frame -->
+  <rect x="36" y="36" width="1208" height="568" rx="28" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5" />
+
+  <!-- Top badge -->
+  <g transform="translate(640, 128)">
+    <rect x="-152" y="-18" width="304" height="36" rx="18" fill="#0ea5e9" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+    <circle cx="-126" cy="0" r="4" fill="#38bdf8" />
+    <text x="10" y="5" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.6">MULTI-TENANT · BUILT-IN MCP</text>
+  </g>
+
+  <!-- Real Setbox Logo + Wordmark -->
+  <g transform="translate(450, 224)">
+    <rect x="0" y="0" width="108" height="108" rx="24" fill="url(#logoBox)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2" />
+    <g transform="translate(54 54) scale(1.75) translate(-32 -31)">
+      <path fill="#38bdf8" d="M18.6 33.6a12.6 12.6 0 0 1 22.8-6.8l-3.3 2.7a8.4 8.4 0 0 0-15.3 4.5v1.6h-4.2v-2Z" />
+      <path fill="#38bdf8" d="M10.4 33.6 14.3 29.8 25.1 40.8 50.2 17.5 54 21.4 25.1 49.6Z" />
+      <path fill="#7dd3fc" d="M42.8 9.2 44.4 13.7 48.9 15.3 44.4 16.9 42.8 21.4 41.2 16.9 36.7 15.3 41.2 13.7Z" />
+    </g>
+    <text x="136" y="79" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="78" font-weight="750" letter-spacing="-2.5">Setbox</text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="640" y="392" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" letter-spacing="-0.2">
+    Calm, clutter-free productivity — personal, home &amp; lightweight teams
+  </text>
+
+  <!-- Divider -->
+  <rect x="340" y="438" width="600" height="1.5" fill="url(#accentLine)" />
+
+  <!-- Stack pills -->
+  <g transform="translate(640, 496)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" text-anchor="middle">
+    <g transform="translate(-396, 0)">
+      <rect x="-66" y="-20" width="132" height="40" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="0" y="5" fill="#e2e8f0">React + Vite</text>
+    </g>
+    <g transform="translate(-252, 0)">
+      <rect x="-54" y="-20" width="108" height="40" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="0" y="5" fill="#e2e8f0">Hono API</text>
+    </g>
+    <g transform="translate(-100, 0)">
+      <rect x="-66" y="-20" width="132" height="40" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="0" y="5" fill="#e2e8f0">Better Auth</text>
+    </g>
+    <g transform="translate(56, 0)">
+      <rect x="-56" y="-20" width="112" height="40" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="0" y="5" fill="#e2e8f0">Drizzle</text>
+    </g>
+    <g transform="translate(204, 0)">
+      <rect x="-68" y="-20" width="136" height="40" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="0" y="5" fill="#e2e8f0">PostgreSQL</text>
+    </g>
+    <g transform="translate(362, 0)">
+      <rect x="-66" y="-20" width="132" height="40" rx="10" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <text x="0" y="5" fill="#7dd3fc">MCP Server</text>
+    </g>
+  </g>
+
+  <!-- Subtle footer -->
+  <text x="640" y="572" text-anchor="middle" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">
+    Single portable Docker container · Zero ads · TypeScript strict
+  </text>
+</svg>
