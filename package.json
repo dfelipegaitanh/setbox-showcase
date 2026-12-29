@@ -1,0 +1,29 @@
+{
+  "name": "setbox",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace=@setbox/api & npm run dev --workspace=@setbox/web & wait",
+    "dev:api": "npm run dev --workspace=@setbox/api",
+    "dev:web": "npm run dev --workspace=@setbox/web",
+    "build": "npm run build --workspace=@setbox/db && npm run build --workspace=@setbox/web && npm run build --workspace=@setbox/api",
+    "typecheck": "npm run typecheck --workspace=@setbox/db && npm run typecheck --workspace=@setbox/api && npm run typecheck --workspace=@setbox/web",
+    "test": "vitest run",
+    "db:generate": "npm run db:generate --workspace=@setbox/db",
+    "db:push": "npm run db:push --workspace=@setbox/db",
+    "db:migrate": "npm run db:migrate --workspace=@setbox/db",
+    "db:studio": "npm run db:studio --workspace=@setbox/db",
+    "start": "npm run start --workspace=@setbox/api"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.7"
+  }
+}

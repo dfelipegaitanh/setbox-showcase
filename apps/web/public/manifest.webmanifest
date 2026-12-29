@@ -1,0 +1,17 @@
+{
+  "name": "Setbox",
+  "short_name": "Setbox",
+  "description": "Multi-tenant productivity app with zero ads and a built-in MCP server.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

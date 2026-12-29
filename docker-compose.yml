@@ -1,0 +1,47 @@
+name: setbox
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: setbox-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-setbox}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-setbox_dev_change_me}
+      POSTGRES_DB: ${POSTGRES_DB:-setbox}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-setbox} -d ${POSTGRES_DB:-setbox}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Perfil opcional para probar localmente el contenedor único de producción:
+  # docker compose --profile prod up --build
+  app:
+    profiles: ["prod"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: setbox-app
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: postgresql://${POSTGRES_USER:-setbox}:${POSTGRES_PASSWORD:-setbox_dev_change_me}@postgres:5432/${POSTGRES_DB:-setbox}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+      BETTER_AUTH_URL: ${BETTER_AUTH_URL:-http://localhost:3000}
+      INTERNAL_CRON_SECRET: ${INTERNAL_CRON_SECRET}
+      ENABLE_BG_WORKER: ${ENABLE_BG_WORKER:-true}
+      MCP_PUBLIC_URL: ${MCP_PUBLIC_URL:-http://localhost:3000/mcp}
+    ports:
+      - "${PORT:-3000}:3000"
+
+volumes:
+  pgdata:
